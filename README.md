@@ -29,7 +29,7 @@ The boundaries matter:
 
 ## Run locally
 
-Requires Go 1.22 or newer.
+Requires Go 1.24 or newer.
 
 ```bash
 export SIGNAL_JWT_SECRET="change-me-to-a-long-random-secret"
@@ -173,7 +173,7 @@ The main implementation is under `internal/httpapi/`, with authentication in `in
 
 ## 本地运行
 
-需要 Go 1.22 或更高版本。
+需要 Go 1.24 或更高版本。
 
 ```bash
 export SIGNAL_JWT_SECRET="change-me-to-a-long-random-secret"
